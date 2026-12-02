@@ -4,13 +4,13 @@
 
 ## Kurulum
 
-1. [Son sürümün](../../releases/latest) APK dosyasını (`Kopru-vX.Y.apk`) iki telefona da indirip kur.
+1. [apk](apk) klasöründeki `Kopru-vX.Y.apk` dosyasını iki telefona da indirip kur.
 2. İlk açılışta hattın takılı olduğu telefonda **Verici**'yi, ana telefonda **Alıcı**'yı seç.
 3. Alıcı'da **QR kodu tara**'ya bas ve Verici'nin ekranındaki QR kodu okut.
 
 ## Güncelleme
 
-Uygulama yeni sürümü kendisi fark eder (günde en fazla bir kez bakar, bunun için telefonu ayrıca uyandırmaz) ve bildirim gösterir. Bildirime ya da uygulamadaki **Güncelle**'ye dokunmak yeterli.
+Uygulama yeni sürümü kendisi fark eder (günde en fazla bir kez bu depodaki `guncelleme.json` dosyasına bakar; bunun için telefonu ayrıca uyandırmaz) ve bildirim gösterir. Bildirime ya da uygulamadaki **Güncelle**'ye dokunmak yeterli. İndirilen dosya yüklenmeden önce doğrulanır.
 
 ## Gizlilik
 

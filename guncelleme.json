@@ -1,0 +1,14 @@
+{
+  "surum": "1.7",
+  "kod": 9,
+  "apk": "apk/Kopru-v1.7.apk",
+  "boyut": 6505908,
+  "sha256": "1823e0eb36009825e284d36ea9c3b4414cc8fa70e50819623beb9f23dc6fe0e6",
+  "notlar": [
+    "Yeni simge",
+    "Tek uygulama: ilk açılışta Verici ya da Alıcı seçilir",
+    "Güncellemeler artık uygulamanın içinden gelir",
+    "Daha az pil: gereksiz uyanmalar kaldırıldı",
+    "Arama ekranındayken ses tuşu zili susturur"
+  ]
+}
