@@ -1,11 +1,11 @@
 {
-  "surum": "2.0",
-  "kod": 12,
-  "apk": "apk/Kopru-v2.0.apk",
-  "boyut": 6519376,
-  "sha256": "90187c2d72997649dc5337a00a3e8a050307e195845ca001b79cd1b1249faf38",
+  "surum": "2.1",
+  "kod": 13,
+  "apk": "apk/Kopru-v2.1.apk",
+  "boyut": 6520896,
+  "sha256": "defc1104980153070edb342e170143717c306c66dbb34612089fbaf1afd0221e",
   "notlar": [
-    "Uygulamada telefon modeli adları kaldırıldı: her yerde sadece Verici ve Alıcı yazıyor",
-    "Gelen arama bildiriminde \"… arıyor\" yazıyor"
+    "SMS'teki bağlantılar açılabiliyor: bildirimde \"Bağlantıyı aç\" düğmesi var",
+    "Uygulamadaki son gelenler listesinde bağlantılara dokununca tarayıcıda açılır"
   ]
 }
