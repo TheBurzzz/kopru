@@ -1,10 +1,11 @@
 {
-  "surum": "1.9",
-  "kod": 11,
-  "apk": "apk/Kopru-v1.9.apk",
-  "boyut": 6519248,
-  "sha256": "ffacc627cf0960773b56fe58f7b851740bcb0088db3d190c1a77804092a8a0d4",
+  "surum": "2.0",
+  "kod": 12,
+  "apk": "apk/Kopru-v2.0.apk",
+  "boyut": 6519376,
+  "sha256": "90187c2d72997649dc5337a00a3e8a050307e195845ca001b79cd1b1249faf38",
   "notlar": [
-    "Bildirimlerin solunda Köprü simgesi yerine bildirimin kendi renkli simgesi görünür"
+    "Uygulamada telefon modeli adları kaldırıldı: her yerde sadece Verici ve Alıcı yazıyor",
+    "Gelen arama bildiriminde \"… arıyor\" yazıyor"
   ]
 }
