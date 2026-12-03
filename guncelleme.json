@@ -1,11 +1,10 @@
 {
-  "surum": "1.8",
-  "kod": 10,
-  "apk": "apk/Kopru-v1.8.apk",
-  "boyut": 6517268,
-  "sha256": "9962467a89b1390ed392d46ac888de67ac6b9dc71dea37aba774b996a0d29c18",
+  "surum": "1.9",
+  "kod": 11,
+  "apk": "apk/Kopru-v1.9.apk",
+  "boyut": 6519248,
+  "sha256": "ffacc627cf0960773b56fe58f7b851740bcb0088db3d190c1a77804092a8a0d4",
   "notlar": [
-    "Her bildirimin kendi renkli simgesi var: SMS, kod, arama, cevapsız arama, pil ve uyarılar",
-    "Durum çubuğunda da bildirimin türüne göre simge görünür"
+    "Bildirimlerin solunda Köprü simgesi yerine bildirimin kendi renkli simgesi görünür"
   ]
 }
